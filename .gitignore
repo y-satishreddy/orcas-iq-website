@@ -1,0 +1,9 @@
+*.zip
+*.rar
+.DS_Store
+Thumbs.db
+__MACOSX/
+.env
+*.log
+node_modules/
+.vscode/
